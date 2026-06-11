@@ -1,0 +1,144 @@
+### kubectl version
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### cluster-info
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### nodes
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### nodes yaml
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### namespaces
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### api-resources
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### apiservices
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### all resources
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### deployments
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### statefulsets
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### daemonsets
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### jobs
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### cronjobs
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### CRDs
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### CRDs yaml
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### validating webhooks
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### mutating webhooks
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### storage classes
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### PVs
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### PVCs
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### ingresses
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### network policies
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### pod disruption budgets
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### resource quotas
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### limit ranges
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### RBAC cluster roles
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### RBAC cluster role bindings
+```
+(no output) — /bin/sh: 1: kubectl: not found
+```
+
+### node resource usage
+```
+metrics-server unavailable
+```
+
+### pod resource usage
+```
+metrics-server unavailable
+```
